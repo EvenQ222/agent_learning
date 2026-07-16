@@ -13,6 +13,7 @@ __pycache__/
 venv/
 ENV/
 env/
+agent_env/
 
 # 日志文件
 *.log
@@ -24,3 +25,4 @@ Thumbs.db
 # IDE配置文件
 .vscode/
 .idea/
+.agents/
